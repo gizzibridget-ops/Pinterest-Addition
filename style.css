@@ -1,0 +1,136 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: #f7f7f7;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  padding: 20px;
+  background: #fff;
+  border-right: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  margin-top: 0;
+}
+
+.sidebar input {
+  margin: 10px 0;
+  padding: 8px;
+}
+
+.sidebar button {
+  padding: 8px;
+  margin-bottom: 5px;
+  background: #e60023;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#savedThemesList li {
+  cursor: pointer;
+  padding: 5px;
+  list-style: none;
+}
+
+#savedThemesList li.selected {
+  background: #e60023;
+  color: white;
+}
+
+/* Main Content */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+h1#boardTitle {
+  margin-top: 0;
+}
+
+/* Pin Grid */
+.pin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.pin {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  cursor: pointer;
+  opacity: 0;
+  animation: fadeIn 0.5s forwards;
+  transition: transform 0.2s;
+}
+
+.pin:hover {
+  transform: scale(1.05);
+}
+
+.pin img {
+  width: 100%;
+  display: block;
+}
+
+/* Hover overlay */
+.overlay {
+  position: absolute;
+  bottom: 0;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  width: 100%;
+  padding: 5px;
+  font-size: 12px;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.pin:hover .overlay {
+  opacity: 1;
+}
+
+/* Loading Spinner */
+.loading {
+  text-align: center;
+  margin: 20px 0;
+  display: none;
+  font-weight: bold;
+}
+
+/* Fade-out animation */
+.fade-out {
+  opacity: 0 !important;
+  transition: opacity 0.4s ease-in-out;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+  }
+}

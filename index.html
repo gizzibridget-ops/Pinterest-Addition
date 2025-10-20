@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Pinterest Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2>Saved Boards</h2>
+      <ul id="savedThemesList"></ul>
+      <input type="text" id="themeInput" placeholder="Enter a theme..." />
+      <button id="generateBtn">Generate Board</button>
+      <button id="saveThemeBtn">Save Board</button>
+    </aside>
+
+    <main class="main">
+      <h1 id="boardTitle">Your AI Board</h1>
+      <div id="pinGrid" class="pin-grid"></div>
+      <div id="loadingSpinner" class="loading">Loading...</div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
